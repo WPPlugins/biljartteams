@@ -1,0 +1,43 @@
+.btwp-activities-wrap,
+.btwp-archive-wrap {
+    max-width: 1100px;
+    overflow-x: auto;
+}
+
+.btwp-activities-table,
+.btwp-archive-table {
+    min-width: 720px;
+}
+
+.btwp-activities-table th,
+.btwp-activities-table td,
+.btwp-archive-table th,
+.btwp-archive-table td {
+    vertical-align: middle;
+}
+
+.btwp-activity-field {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.btwp-activity-actions {
+    text-align: right;
+    width: 140px;
+}
+
+.btwp-row-actions {
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.btwp-archive-name {
+    width: 40%;
+}
+
+.btwp-empty-activities,
+.btwp-empty-archive {
+    margin: 1rem 0;
+}

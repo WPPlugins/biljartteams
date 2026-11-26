@@ -1,0 +1,339 @@
+.btwp {
+    margin: 1rem 0;
+}
+
+.btwp-title {
+    margin: 0 0 0.75rem;
+}
+
+.btwp-segment-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 0 1rem;
+}
+
+.btwp-segment-link {
+    border: 1px solid currentColor;
+    border-radius: 0.25rem;
+    padding: 0.35rem 0.65rem;
+    text-decoration: none;
+}
+
+.btwp-segment-current {
+    font-weight: 700;
+}
+
+.btwp-segment-title {
+    margin-top: 1.25rem;
+}
+
+.btwp-nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+}
+
+.btwp-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.btwp-archive-list {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.btwp-archive-item + .btwp-archive-item {
+    margin-top: 0.4rem;
+}
+
+.btwp-table caption {
+    font-weight: 600;
+    padding: 0.5rem;
+    text-align: left;
+}
+
+.btwp-table th,
+.btwp-table td {
+    border-bottom: 1px solid currentColor;
+    padding: 0.45rem 0.5rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+tr.btwp-player-captain td.btwp-player-name::after {
+    background-color: #62b3d5;
+    border: 1px solid #62b3d5;
+    color: #fff;
+    content: "TL";
+}
+
+tr.btwp-player-new td.btwp-player-name::after {
+    background-color: #c6d562;
+    border: 1px solid #c6d562;
+    color: #fff;
+    content: "N";
+}
+
+tr.btwp-player-reserve td.btwp-player-name::after {
+    background-color: #aaa;
+    color: #fff;
+    content: "R";
+    font-weight: normal;
+}
+
+td.btwp-player-name::after {
+    border-radius: 20%;
+    display: inline-block;
+    font-size: 63%;
+    margin-left: 1em;
+    padding: 0.15em 0.35em;
+}
+
+.btwp-deceased::after {
+    content: "\2020";
+    font-size: smaller;
+    line-height: normal;
+    vertical-align: super;
+}
+
+.btwp-tmc-old {
+    margin-right: 0.5em;
+    text-decoration: line-through;
+}
+
+.btwp-tmc-new {
+    color: #000;
+    font-weight: bold;
+    margin-left: 0.5em;
+}
+
+.btwp-message,
+.btwp-error {
+    margin: 0.75rem 0;
+}
+
+.btwp-qrplayerlists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    margin: 0 0 1rem;
+}
+
+.btwp-qrplayerlist h2 {
+    font-size: 1.25rem;
+    margin: 0 0 0.5rem;
+}
+
+.btwp-qr {
+    min-height: 250px;
+    width: 250px;
+}
+
+.btwp-logocontainer {
+    margin: 1rem 0 0.5rem;
+    text-align: center;
+}
+
+.btwp-logo {
+    height: auto;
+    max-width: 100%;
+}
+
+.btwp-change-new {
+    margin-left: 0.5rem;
+}
+
+.btwp-chart-container {
+    height: 30vh;
+    min-height: 220px;
+    position: relative;
+    width: 100%;
+}
+
+.btwp-result-graph-note {
+    margin: 1rem 0 0.5rem;
+}
+
+.btwp-game-result-table {
+    cursor: pointer;
+}
+
+.btwp-game-result-table.btwp-selected {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.btwp-table-scroll {
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+.btwp-playerranking-table {
+    --btwp-sticky-first-column: 3rem;
+}
+
+.btwp-playerranking-table th:nth-child(1),
+.btwp-playerranking-table td:nth-child(1),
+.btwp-playerranking-table th:nth-child(2),
+.btwp-playerranking-table td:nth-child(2) {
+    position: sticky;
+    z-index: 1;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.btwp-playerranking-table th:nth-child(1),
+.btwp-playerranking-table td:nth-child(1) {
+    left: 0;
+    width: var(--btwp-sticky-first-column);
+    min-width: var(--btwp-sticky-first-column);
+}
+
+.btwp-playerranking-table th:nth-child(2),
+.btwp-playerranking-table td:nth-child(2) {
+    left: var(--btwp-sticky-first-column);
+    min-width: 10rem;
+    box-shadow: 1px 0 0 currentColor;
+}
+
+.btwp-playerranking-table th:nth-child(-n+2) {
+    z-index: 2;
+}
+
+.btwp-game-result-table,
+.btwp-player-games-table {
+    --btwp-sticky-first-column: 4.5rem;
+}
+
+.btwp-game-result-table th:nth-child(1),
+.btwp-game-result-table td:nth-child(1),
+.btwp-game-result-table th:nth-child(2),
+.btwp-game-result-table td:nth-child(2),
+.btwp-player-games-table th:nth-child(1),
+.btwp-player-games-table td:nth-child(1),
+.btwp-player-games-table th:nth-child(2),
+.btwp-player-games-table td:nth-child(2) {
+    position: sticky;
+    z-index: 1;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.btwp-game-result-table th:nth-child(1),
+.btwp-game-result-table td:nth-child(1),
+.btwp-player-games-table th:nth-child(1),
+.btwp-player-games-table td:nth-child(1):not(:only-child) {
+    left: 0;
+    width: var(--btwp-sticky-first-column);
+    min-width: var(--btwp-sticky-first-column);
+}
+
+.btwp-game-result-table th:nth-child(2),
+.btwp-game-result-table td:nth-child(2),
+.btwp-player-games-table th:nth-child(2),
+.btwp-player-games-table td:nth-child(2) {
+    left: var(--btwp-sticky-first-column);
+    min-width: 10rem;
+    box-shadow: 1px 0 0 currentColor;
+}
+
+.btwp-game-result-table th:nth-child(-n+2),
+.btwp-player-games-table th:nth-child(-n+2) {
+    z-index: 2;
+}
+
+.btwp-player-games-table td.btwp-roundtitle {
+    position: static;
+    width: auto;
+    min-width: 0;
+    text-align: center;
+}
+
+.btwp-allocation-scroll {
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 2rem;
+}
+
+.btwp-allocation-table th {
+    white-space: nowrap;
+}
+
+.btwp-allocation-table caption {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    width: fit-content;
+    max-width: 100%;
+    background: #fff;
+    text-align: left;
+}
+
+.btwp-allocation-table td {
+    min-width: 10rem;
+}
+
+.btwp-allocation-table thead th:first-child,
+.btwp-allocation-table tbody th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: #fff;
+    box-shadow: 1px 0 0 #ccc;
+}
+
+.btwp-allocation-table thead th:first-child {
+    z-index: 2;
+}
+
+.btwp-allocation-table .bt-allocation-match div + div {
+    font-size: 0.85em;
+    margin-top: 0.35rem;
+}
+
+.btwp-allocation-table .bt-allocation-free,
+.btwp-allocation-table .bt-allocation-break {
+    background: #f3f3f3;
+}
+
+.btwp-allocation-table .bt-allocation-break {
+    text-align: center;
+}
+/* Match comments, scoped to the plugin to avoid changing theme controls. */
+.btwp-comment-marker { margin-left: .2em; }
+.btwp-match-comments { margin: .25rem 0 1rem; white-space: normal; }
+.btwp-match-note { display: inline-block; position: relative; margin-left: .3em; }
+.btwp-match-note > summary { display: inline; cursor: pointer; list-style: none; }
+.btwp-match-note > summary::-webkit-details-marker { display: none; }
+.btwp-match-note > .btwp-match-note-text { display: none; }
+.btwp-match-note[open] > .btwp-match-note-text,
+.btwp-match-note:hover > .btwp-match-note-text,
+.btwp-match-note:focus-within > .btwp-match-note-text {
+    display: block;
+    position: absolute;
+    z-index: 10;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: min(24rem, 80vw);
+    padding: .6rem;
+    border: 1px solid #777;
+    border-radius: .25rem;
+    background: #fff;
+    color: #222;
+    white-space: normal;
+    text-align: left;
+    box-shadow: 0 2px 6px #0003;
+}
